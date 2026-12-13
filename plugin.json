@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "martllm",
+  "version": "1.1.0",
+  "description": "Make and edit pictures, start videos and music, and price any request with your MartLLM account from Hermes. Includes a price catalog that needs no account and the MartLLM skill.",
+  "author": {
+    "name": "MartLLM, Inc.",
+    "email": "contact@martllm.com",
+    "url": "https://martllm.com"
+  },
+  "homepage": "https://martllm.com/docs/hermes",
+  "repository": "https://github.com/al-global-tech/martllm-hermes",
+  "license": "MIT",
+  "keywords": [
+    "ai video",
+    "ai image",
+    "music",
+    "text to speech",
+    "model prices",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "martllm": {
+          "trust": "untrusted",
+          "timeout": 600
+        }
+      }
+    }
+  }
+}
