@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 (2026-12-13)
+
+- Fewer questions: the skill no longer checks the balance before making something (in Hermes every call
+  to the signed-in server asks first, the free ones too). README and guide now say what Hermes asks about.
+
 ## 1.1.0 (2026-12-13)
 
 - One install line that also signs in and opens a chat:

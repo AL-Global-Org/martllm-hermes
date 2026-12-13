@@ -6,7 +6,7 @@ hermes plugins install al-global-tech/martllm-hermes --enable && hermes mcp logi
 
 Then ask: "make a 5-second video of a glass bottle on a beach and save it here".
 
-The first time, press **Allow** in the browser that opens. Hermes asks you before each paid request.
+The first time, press **Allow** in the browser that opens. Hermes asks you before each request that uses your MartLLM account.
 
 ![MartLLM](assets/logo.png)
 
@@ -47,7 +47,8 @@ then run `hermes mcp login martllm` once in a terminal.
 ### Approvals and spending
 
 - Each call to the `martllm` server asks first: **Allow once**, **Allow for this session** (that tool, for
-  this chat) or **Add to permanent allowlist**. Price lookups never ask.
+  this chat) or **Add to permanent allowlist**. It asks for free calls such as your balance too; price
+  lookups never ask.
 - One-line runs (`hermes -z "..."`, `hermes chat -q "..."`) and scheduled jobs cannot ask, so they refuse
   every paid call you have not allowed before. Run the request in a chat, or allow that tool permanently
   once in a chat.

@@ -113,9 +113,11 @@ A failed picture, video or track costs nothing.
 
 ## Approvals in Hermes
 
-Hermes asks the user before each call to the `martllm` server, because these calls can spend money. The
-user can answer **Once**, **Session** (that tool, for the rest of the chat) or **Always**. Calls to
-`martllm-prices` never spend and are not asked about.
+Hermes asks the user before each call to the `martllm` server, because these calls can spend money, and
+it asks for the free ones too (`balance`, `upload_link`, `list_library`). The user can answer **Once**,
+**Session** (that tool, for the rest of the chat) or **Always**. Calls to `martllm-prices` are not asked
+about, so price with them. Keep the questions few: call `balance` only when the user asks for it or a
+call says the credit ran out, and never just to check before making something.
 
 When a call answers that the user did not approve it, stop and tell the user, in one or two lines, that
 making it needs their yes. A one-line command (`hermes -z ...` or `hermes chat -q ...`) and scheduled jobs
