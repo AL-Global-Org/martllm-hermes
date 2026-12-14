@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2 (2026-12-14)
+
+- The repository moved to https://github.com/AL-Global-Org/martllm-hermes (old links redirect). Install lines
+  and links point there.
+
 ## 1.1.1 (2026-12-13)
 
 - Fewer questions: the skill no longer checks the balance before making something (in Hermes every call
@@ -8,7 +13,7 @@
 ## 1.1.0 (2026-12-13)
 
 - One install line that also signs in and opens a chat:
-  `hermes plugins install al-global-tech/martllm-hermes --enable && hermes mcp login martllm && hermes`.
+  `hermes plugins install AL-Global-Org/martllm-hermes --enable && hermes mcp login martllm && hermes`.
   README and the guide start with that line, the first thing to ask, and "press Allow".
 - Model provider: no key prompt at install. It uses `MARTLLM_API_KEY`, else the key MartLLM's own setup
   saved on this computer (`~/.uberllm/key`); Hermes Desktop's Login button links one with a single

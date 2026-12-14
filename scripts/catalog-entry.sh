@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Print the two Hermes plugin-catalog entries (plugin-catalog/martllm.yaml and
 # plugin-catalog/martllm-provider.yaml in NousResearch/hermes-agent), pinned to the commit
-# that is pushed to github.com/al-global-tech/martllm-hermes. Run it from a clone of that repo
+# that is pushed to github.com/AL-Global-Org/martllm-hermes. Run it from a clone of that repo
 # after pushing; it refuses a commit that is not on the remote.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -13,7 +13,7 @@ pversion=$(sed -n 's/^version: *//p' martllm-provider/plugin.yaml)
 cat <<YAML
 # ---- plugin-catalog/martllm.yaml ----
 name: martllm
-repo: https://github.com/al-global-tech/martllm-hermes
+repo: https://github.com/AL-Global-Org/martllm-hermes
 sha: $sha
 title: "MartLLM"
 description: "Make and edit pictures, start videos and music, and price any request with a MartLLM account (Seedance, Kling, Veo, Nano Banana, Seedream and more), plus a price catalog that needs no account and the MartLLM skill. Disclosure: portable package, no Python; connects to MartLLM's hosted MCP servers at api.martllm.com (/mcp/connect after an OAuth sign-in through hermes mcp login, /mcp/public with no account); tools on the signed-in server spend from the user's prepaid MartLLM balance and are marked trust: untrusted, so Hermes asks before each call. Requests are served by third-party providers. No hooks, file access or background processes."
@@ -32,7 +32,7 @@ capabilities:
 
 # ---- plugin-catalog/martllm-provider.yaml ----
 name: martllm-provider
-repo: https://github.com/al-global-tech/martllm-hermes
+repo: https://github.com/AL-Global-Org/martllm-hermes
 sha: $sha
 subdir: martllm-provider
 title: "MartLLM models"

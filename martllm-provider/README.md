@@ -8,7 +8,7 @@ balance, through MartLLM's OpenAI-compatible API (`https://api.martllm.com/v1`).
 Needs Hermes Agent 0.22.0 or later (`hermes --version`).
 
 ```bash
-hermes plugins install al-global-tech/martllm-hermes/martllm-provider --enable && hermes model
+hermes plugins install AL-Global-Org/martllm-hermes/martllm-provider --enable && hermes model
 ```
 
 Pick **MartLLM**, then a model. Or for one chat: `hermes chat --provider martllm -m anthropic/claude-sonnet-5.5`.

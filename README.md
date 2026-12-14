@@ -1,7 +1,7 @@
 # MartLLM plugin for Hermes Agent
 
 ```bash
-hermes plugins install al-global-tech/martllm-hermes --enable && hermes mcp login martllm && hermes
+hermes plugins install AL-Global-Org/martllm-hermes --enable && hermes mcp login martllm && hermes
 ```
 
 Then ask: "make a 5-second video of a glass bottle on a beach and save it here".
@@ -23,7 +23,7 @@ with one MartLLM account, and see what a request costs before you spend. Needs H
    email; it makes the account if you have none) and press **Allow**. There is no key to copy.
 3. Starts a Hermes chat.
 
-Hermes Desktop: **Skills → Plugins → Install from Git**, enter `al-global-tech/martllm-hermes`, turn it on,
+Hermes Desktop: **Skills → Plugins → Install from Git**, enter `AL-Global-Org/martllm-hermes`, turn it on,
 then run `hermes mcp login martllm` once in a terminal.
 
 ### What you can ask
@@ -60,7 +60,7 @@ then run `hermes mcp login martllm` once in a terminal.
 ### Run Hermes itself on MartLLM models (optional)
 
 ```bash
-hermes plugins install al-global-tech/martllm-hermes/martllm-provider --enable && hermes model
+hermes plugins install AL-Global-Org/martllm-hermes/martllm-provider --enable && hermes model
 ```
 
 Pick **MartLLM**, then a model (Claude, DeepSeek, Kimi, GLM, Qwen and more), billed from the same balance.
