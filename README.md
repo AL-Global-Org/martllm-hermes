@@ -92,10 +92,9 @@ sent through MartLLM are served by third-party providers. Prices: https://martll
   press **Allow**, then start a new chat.
 - **`hermes mcp list` shows no servers:** it lists only servers you added yourself; the plugin's two
   servers still load in every chat.
-- **Changing a picture or video:** Hermes needs it as a web link. Pictures Hermes made in the same chat
-  already have one (it works for 6 hours); for a file on your computer, give Hermes a link to it (a small
-  picture also works as it is). With the next MartLLM update, Hermes sends any file from your computer
-  itself.
+- **Changing a picture or video:** pictures Hermes made in the same chat already have a link (it works
+  for 6 hours). For a file on your computer, give Hermes its path: it gets a one-time upload link from
+  MartLLM (no key involved), sends the file and uses it. A web link to the file works too.
 
 ### Update and remove
 

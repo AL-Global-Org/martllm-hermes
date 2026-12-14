@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3 (2026-12-14)
+
+- README: a file on your computer goes in by its path (one-time upload link); the "next update" note is gone.
+
 ## 1.1.2 (2026-12-14)
 
 - The repository moved to https://github.com/AL-Global-Org/martllm-hermes (old links redirect). Install lines
