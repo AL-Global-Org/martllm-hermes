@@ -1,6 +1,6 @@
 name: martllm-provider
 kind: model-provider
-version: 1.1.1
+version: 1.1.2
 description: "MartLLM: run Hermes on Claude, DeepSeek, Kimi, GLM, Qwen and other chat models with one MartLLM key and prepaid balance"
 author: MartLLM, Inc.
 license: MIT

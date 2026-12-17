@@ -32,6 +32,7 @@ logger = logging.getLogger(__name__)
 MODELS_URL = "https://api.martllm.com/v1/models"
 SAVED_KEY = Path.home() / ".uberllm" / "key"
 LINK_URL = "https://api.martllm.com/api/v1/cli/link"
+KEY_PREFIXES = ("ull_", "mart_")
 
 
 def saved_key(path: Path = SAVED_KEY) -> str | None:
@@ -40,7 +41,7 @@ def saved_key(path: Path = SAVED_KEY) -> str | None:
         key = path.read_text(encoding="utf-8").strip()
     except OSError:
         return None
-    return key if key.startswith("ull_") and len(key) > 8 and key.isprintable() and " " not in key else None
+    return key if key.startswith(KEY_PREFIXES) and len(key) > 8 and key.isprintable() and " " not in key else None
 
 
 def pickable_model_ids(items) -> list[str]:
@@ -93,7 +94,7 @@ def poll_device_login(state) -> dict:
         return {"status": "pending"}
     outcome = answer.get("status")
     key = answer.get("api_key")
-    if outcome == "approved" and isinstance(key, str) and key.startswith("ull_"):
+    if outcome == "approved" and isinstance(key, str) and key.startswith(KEY_PREFIXES):
         return {"status": "approved", "credential": key}
     if outcome in ("pending", "denied", "expired"):
         return {"status": outcome}
@@ -102,7 +103,7 @@ def poll_device_login(state) -> dict:
 
 def save_device_login(credential, path: Path = SAVED_KEY) -> None:
     """Save the linked key where MartLLM's other tools look for it (~/.uberllm/key, owner-only)."""
-    if not (isinstance(credential, str) and credential.startswith("ull_")):
+    if not (isinstance(credential, str) and credential.startswith(KEY_PREFIXES)):
         raise ValueError("MartLLM did not send a key")
     path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
     tmp = path.with_name(path.name + ".tmp")
